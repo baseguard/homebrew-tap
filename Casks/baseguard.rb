@@ -1,6 +1,6 @@
 cask "baseguard" do
-  version "0.3.3"
-  sha256 "435606c8e76e3874db70804b9d1148473d14cf910da599cf46b1bb9c6625a053"
+  version "0.4.4"
+  sha256 "10841460289176cf159823f2628d346cad83d65ebaf2a0480301076f0e28f6f6"
 
   url "https://github.com/baseguard/baseguard-release/releases/download/v#{version}/bg-darwin-arm64.pkg"
   name "Baseguard"
