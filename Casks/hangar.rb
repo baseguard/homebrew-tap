@@ -1,6 +1,6 @@
 cask "hangar" do
-  version "1.1.0"
-  sha256 "f4b054fae2731b473364ba500bef0d09a0a2aed9e4b25a1c9d016d2a33d3301c"
+  version "1.2.0"
+  sha256 "65772c8fb3177ec81f332d5a896032ab0b04e09cf1e2ab1ea659d2cd00174d66"
 
   url "https://github.com/baseguard/hangar/releases/download/v#{version}/Hangar.dmg"
   name "Hangar"
